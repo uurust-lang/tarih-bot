@@ -135,7 +135,7 @@ def initialize_chat():
     genai.configure(api_key=api_key)
     
     model = genai.GenerativeModel(
-        model_name='gemini-1.5-flash',
+        model_name='gemini-pro',
         generation_config={
             'temperature': 0.7,
             'top_p': 0.95,
@@ -222,5 +222,4 @@ st.markdown(
     "Lügi - Lügat-ı Tarih | Tasarım: Uğur Üstün | Powered by Google Gemini"
     "</div>",
     unsafe_allow_html=True
-
 )
